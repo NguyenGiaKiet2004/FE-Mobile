@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme cho ứng dụng, kế thừa từ Material Components -->
+    <style name="Theme.ID_FACE_APP" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Tùy chỉnh theme nếu cần -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="android:statusBarColor">@color/purple_700</item>
+    </style>
+</resources>
